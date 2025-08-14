@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# But include:
+!*.py
+!requirements.txt
+!Readme.md
+!.gitignore
